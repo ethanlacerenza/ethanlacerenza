@@ -1,97 +1,152 @@
-<!-- README.md -->
-
-<!-- ───────────────────────────────────────────────────────────── -->
-<!-- 🎯  ANIMATED HEADING  --------------------------------------- -->
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=600&color=F70000&center=true&vCenter=true&width=900&height=70&lines=Ethan+Lacerenza+%7C+Red+Team+Lead;Malware+Developer+%2F+OffSec+Engineer;Break+Things+%E2%86%92+Understand+Them+%E2%86%92+Defend+Them"
-    alt="typing intro"
-  />
-</p>
-
-<!-- ───────────────────────────────────────────────────────────── -->
-<!-- 🅰  ASCII BANNER  ------------------------------------------- -->
-
-
+<!-- ═══════════════════════════════════════════════════════════════════
+     ethanlacerenza / README.md
+     assets/*.svg  → animazioni CSS custom (header glitch, terminale, divider)
+     profile/*.svg → card stats generate dalla GitHub Action (.github/workflows)
+     ═══════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-💼 <strong>Red Team Leader</strong> &nbsp;•&nbsp;
-💻 Penetration Tester / DevSecOps<br/>
-🎮  Gym Rat &nbsp;•&nbsp; Metal Head &nbsp;•&nbsp; Anime Fan &nbsp;•&nbsp; Relentless Hacker
-</p>
-
----
-
-## 🚀 About Me
-- Offensive security engineer with an automation obsession and threat-driven mindset.  
-- I build **custom implants, loaders and C2s** for **fully authorized engagements only**.  
-- Motto: *“If I can’t break it, I can’t protect it.”*
-
----
-
-## 🛠️ Arsenal
-<p>
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
-  <!-- Frameworks & tooling -->
-  <br/>
-  <img src="https://img.shields.io/badge/CobaltStrike-911313?style=for-the-badge&logo=starship&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sliver-7C3AED?style=for-the-badge&logo=protobuf&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-333?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/K8s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
-</p>
-
----
-
-## 🔭 Current Ops
-- 🖤 Crafting **file-less Rust loaders** to glide past EDR.  
-- ☁️ Scaling a **serverless C2** on AWS Lambda.  
-- 🤖 Researching **LLM-assisted phishing** (red-team POV).  
-
----
-
-## 🏆 Trophies & Stats
-<p align="center">
-  <!-- Trophy shelf -->
-  <img src="https://github-profile-trophy.vercel.app/?username=ethanlacerenza&theme=darkhub&title=Followers,Stars,Commit&margin-w=15&no-bg=true" />
+  <img src="assets/header.svg" width="100%" alt="ETHAN LACERENZA — Red Team Lead"/>
 </p>
 
 <p align="center">
-  <!-- GitHub Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=ethanlacerenza&theme=dark&hide_border=true&background=00000000"/>
-</p>
-
-<p align="center">
-  <!-- Top languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ethanlacerenza&layout=compact&theme=dark&hide_border=true&langs_count=8"/>
-</p>
-
----
-
-## ⚠️ Ethical Disclaimer
-The code in this profile is **for educational and lab use only**.  
-Any misuse is entirely outside the responsibility of the author or contributors.
-
----
-
-## 📬 Get in Touch
-<p>
   <a href="https://github.com/ethanlacerenza">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/ethan-lacerenza-2633421ab/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=black">
-  </a>
-  <a href="mailto:contact@ethanredteam.io">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF1F3D&center=true&vCenter=true&width=720&height=40&lines=%5B*%5D+initializing+payload...;%5B%2B%5D+access+granted+%E2%80%94+welcome+operator;Break+%E2%86%92+Understand+%E2%86%92+Defend;Custom+implants+%C2%B7+loaders+%C2%B7+C2+infrastructure;Authorized+engagements+only." alt="typing intro"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ethanlacerenza&style=flat-squ
+  <img src="https://komarev.com/ghpvc/?username=ethanlacerenza&style=for-the-badge&color=ff1f3d&label=TARGETS+ACQUIRED" alt="profile views"/>
+  <img src="https://img.shields.io/badge/STATUS-ON__ENGAGEMENT-ff1f3d?style=for-the-badge&labelColor=07070b" alt="status"/>
+  <img src="https://img.shields.io/badge/OPSEC-AUTHORIZED__ONLY-39ff88?style=for-the-badge&labelColor=07070b" alt="opsec"/>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+
+## `> whoami`
+
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="root@redteam:~$ whoami — Ethan Lacerenza, Red Team Lead"/>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**💼 Day job**
+- Red Team Leader
+- Penetration Tester / DevSecOps
+- Offensive security engineer with an automation obsession and a threat-driven mindset
+
+</td>
+<td width="50%" valign="top">
+
+**🎮 Off the clock**
+- 🏋️ Gym rat
+- 🤘 Metal head
+- 🍥 Anime fan
+- 💀 Relentless hacker
+
+</td>
+</tr>
+</table>
+
+> *"If I can't break it, I can't protect it."*
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+
+## `> ls ~/arsenal`
+
+<table>
+<tr>
+<td align="center" width="140"><code>languages</code></td>
+<td><img src="https://skillicons.dev/icons?i=rust,go,py,bash,powershell&theme=dark" alt="Rust, Go, Python, Bash, PowerShell"/></td>
+</tr>
+<tr>
+<td align="center"><code>c2 / offense</code></td>
+<td>
+  <img src="https://img.shields.io/badge/%E2%98%A0_Cobalt_Strike-07070b?style=for-the-badge&labelColor=07070b" alt="Cobalt Strike"/>
+  <img src="https://img.shields.io/badge/%E2%9A%94_Sliver-07070b?style=for-the-badge&labelColor=07070b" alt="Sliver"/>
+  <img src="https://img.shields.io/badge/Metasploit-07070b?style=for-the-badge&logo=metasploit&logoColor=ff1f3d" alt="Metasploit"/>
+</td>
+</tr>
+<tr>
+<td align="center"><code>infra / devsecops</code></td>
+<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,aws,linux,githubactions&theme=dark" alt="Docker, Kubernetes, Ansible, AWS, Linux, GitHub Actions"/></td>
+</tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+
+## `> ./ops --status`
+
+| status | operation | notes |
+|:---:|---|---|
+| ![](https://img.shields.io/badge/ACTIVE-39ff88?style=flat-square&labelColor=07070b) | 🖤 **Fileless Rust loaders** | EDR evasion R&D for red-team engagements |
+| ![](https://img.shields.io/badge/ACTIVE-39ff88?style=flat-square&labelColor=07070b) | ☁️ **Serverless C2 on AWS Lambda** | scaling, resilient, disposable infra |
+| ![](https://img.shields.io/badge/RESEARCH-ffb000?style=flat-square&labelColor=07070b) | 🤖 **LLM-assisted phishing** | red-team POV → better awareness & detection |
+
+<details>
+<summary><b>⛓️ <code>cat methodology.md</code></b> — break → understand → defend</summary>
+<br/>
+
+```mermaid
+flowchart LR
+    R[🔍 Recon]:::off --> W[🧪 Weaponize]:::off --> IA[🚪 Initial Access]:::off
+    IA --> EX[⚙️ Execute & Persist]:::off --> LM[🕸️ Lateral Movement]:::off --> OBJ[🎯 Objectives]:::off
+    OBJ --> REP[📄 Report]:::bridge --> DET[🛡️ Detection Engineering]:::def --> HARD[🔒 Hardening]:::def
+    HARD -. next engagement .-> R
+
+    classDef off fill:#1a0508,stroke:#ff1f3d,color:#ffd6dc,stroke-width:2px
+    classDef bridge fill:#1a1405,stroke:#ffb000,color:#ffe8b0,stroke-width:2px
+    classDef def fill:#05140c,stroke:#39ff88,color:#c9ffe0,stroke-width:2px
+```
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+
+## `> cat /var/log/activity`
+
+<p align="center">
+  <img src="profile/stats.svg" height="170" alt="GitHub stats"/>
+  <img src="profile/top-langs.svg" height="170" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ethanlacerenza&background=07070B&border=FF1F3D&stroke=FF1F3D&ring=FF1F3D&fire=FF1F3D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=FF1F3D&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ethanlacerenza/ethanlacerenza/output/snake-dark.svg" width="100%" alt="contribution snake"/>
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+
+> [!CAUTION]
+> **Ethical disclaimer** — Everything published on this profile is **for educational and lab use only** and is designed for **fully authorized engagements**.
+> Any misuse is entirely outside the responsibility of the author or contributors.
+
+<details>
+<summary><b>🔐 <code>gpg --decrypt secret.txt.gpg</code></b></summary>
+<br/>
+
+```text
+gpg: encrypted with 4096-bit RSA key
+gpg: decryption failed: No secret key
+
+[!] Nice try. Want the real thing? Scope it, sign it, and let's talk. ↓
+```
+
+</details>
+
+## `> nc -lvnp 443`
+
+<p align="center">
+  <a href="https://github.com/ethanlacerenza"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ethan-lacerenza-2633421ab/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:contact@ethanredteam.io"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Email"/></a>
+</p>
+
+<p align="center">
+  <sub><code>[ connection closed by foreign host ]</code></sub>
+</p>
