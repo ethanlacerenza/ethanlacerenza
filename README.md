@@ -107,21 +107,7 @@ flowchart LR
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-## `> cat /var/log/activity`
 
-<p align="center">
-  <img src="profile/stats.svg" height="170" alt="GitHub stats"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ethanlacerenza&background=07070B&border=FF1F3D&stroke=FF1F3D&ring=FF1F3D&fire=FF1F3D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=FF1F3D&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ethanlacerenza/ethanlacerenza/output/snake-dark.svg" width="100%" alt="contribution snake"/>
-</p>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 > [!CAUTION]
 > **Ethical disclaimer** — Everything published on this profile is **for educational and lab use only** and is designed for **fully authorized engagements**.
