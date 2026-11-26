@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════
      ethanlacerenza / README.md
      assets/*.svg  → animazioni CSS custom (header glitch, terminale, divider)
-     profile/*.svg → card stats generate dalla GitHub Action (.github/workflows)
+     profile/stats.svg → card stats generata dalla GitHub Action (.github/workflows)
      ═══════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
@@ -56,24 +56,26 @@
 
 ## `> ls ~/arsenal`
 
-<table>
-<tr>
-<td align="center" width="140"><code>languages</code></td>
-<td><img src="https://skillicons.dev/icons?i=rust,go,py,bash,powershell&theme=dark" alt="Rust, Go, Python, Bash, PowerShell"/></td>
-</tr>
-<tr>
-<td align="center"><code>c2 / offense</code></td>
-<td>
-  <img src="https://img.shields.io/badge/%E2%98%A0_Cobalt_Strike-07070b?style=for-the-badge&labelColor=07070b" alt="Cobalt Strike"/>
-  <img src="https://img.shields.io/badge/%E2%9A%94_Sliver-07070b?style=for-the-badge&labelColor=07070b" alt="Sliver"/>
-  <img src="https://img.shields.io/badge/Metasploit-07070b?style=for-the-badge&logo=metasploit&logoColor=ff1f3d" alt="Metasploit"/>
-</td>
-</tr>
-<tr>
-<td align="center"><code>infra / devsecops</code></td>
-<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,aws,linux,githubactions&theme=dark" alt="Docker, Kubernetes, Ansible, AWS, Linux, GitHub Actions"/></td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/arsenal.svg" width="100%" alt="Red team arsenal by kill-chain phase: Recon (Nmap, Nuclei, Amass, ffuf), Phishing (GoPhish, Evilginx, Burp Suite), C2 (Cobalt Strike, Sliver, Mythic, Havoc, Metasploit), Payload/Evasion (custom Rust loaders, Donut), AD/Identity (BloodHound CE, NetExec, Impacket, Rubeus, Certipy), Credentials (Mimikatz, Responder, Hashcat), Cloud (AzureHound, ROADtools, Pacu), Infra (Terraform, Ansible, Docker, NGINX redirectors)"/>
+</p>
+
+<details>
+<summary><b>🔗 <code>cat /opt/arsenal/README</code></b> — link ai progetti</summary>
+<br/>
+
+| phase | tools |
+|---|---|
+| `01` **Recon** | [Nmap](https://nmap.org) · [Nuclei](https://github.com/projectdiscovery/nuclei) · [Amass](https://github.com/owasp-amass/amass) · [ffuf](https://github.com/ffuf/ffuf) |
+| `02` **Phishing** | [GoPhish](https://github.com/gophish/gophish) · [Evilginx](https://github.com/kgretzky/evilginx2) · [Burp Suite](https://portswigger.net/burp) |
+| `03` **C2** | [Cobalt Strike](https://www.cobaltstrike.com) · [Sliver](https://github.com/BishopFox/sliver) · [Mythic](https://github.com/its-a-feature/Mythic) · [Havoc](https://github.com/HavocFramework/Havoc) · [Metasploit](https://github.com/rapid7/metasploit-framework) |
+| `04` **Payload / Evasion** | custom Rust loaders · [Donut](https://github.com/TheWover/donut) |
+| `05` **AD / Identity** | [BloodHound CE](https://github.com/SpecterOps/BloodHound) · [NetExec](https://github.com/Pennyw0rth/NetExec) · [Impacket](https://github.com/fortra/impacket) · [Rubeus](https://github.com/GhostPack/Rubeus) · [Certipy](https://github.com/ly4k/Certipy) |
+| `06` **Credentials** | [Mimikatz](https://github.com/gentilkiwi/mimikatz) · [Responder](https://github.com/lgandx/Responder) · [Hashcat](https://hashcat.net) |
+| `07` **Cloud** | [AzureHound](https://github.com/SpecterOps/AzureHound) · [ROADtools](https://github.com/dirkjanm/ROADtools) · [Pacu](https://github.com/RhinoSecurityLabs/pacu) |
+| `08` **Infra** | [Terraform](https://www.terraform.io) · [Ansible](https://www.ansible.com) · [Docker](https://www.docker.com) · NGINX redirectors |
+
+</details>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
@@ -109,7 +111,6 @@ flowchart LR
 
 <p align="center">
   <img src="profile/stats.svg" height="170" alt="GitHub stats"/>
-  <img src="profile/top-langs.svg" height="170" alt="Top languages"/>
 </p>
 
 <p align="center">
